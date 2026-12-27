@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">he2542 — Backend and AI Agent Developer</title>
+  <desc id="desc">A dark technical banner introducing he2542 as a developer building high-concurrency backends and observable AI Agent systems.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#0d2238"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#39d0d8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#58a6ff" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1090" cy="35" r="160" fill="#2f81f7" opacity=".13"/>
+  <circle cx="1150" cy="330" r="120" fill="#39d0d8" opacity=".10"/>
+
+  <g transform="translate(72 66)">
+    <rect width="204" height="34" rx="17" fill="#102b45" stroke="#1f6feb" stroke-opacity=".55"/>
+    <circle cx="18" cy="17" r="5" fill="#58a6ff"/>
+    <text x="32" y="22" fill="#79c0ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="700" letter-spacing="1">BACKEND / AI AGENT</text>
+  </g>
+
+  <text x="72" y="164" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="58" font-weight="800" letter-spacing="5">HE2542</text>
+  <text x="74" y="208" fill="#b1bac4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="500">Building high-concurrency backends &amp; observable AI Agent systems</text>
+  <text x="74" y="252" fill="#58a6ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14" font-weight="700" letter-spacing="2">PYTHON  /  FASTAPI  /  MYSQL · REDIS  /  AI AGENT</text>
+  <text x="74" y="310" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14" font-weight="600" letter-spacing="3">BUILD · BENCHMARK · SHIP</text>
+
+  <g transform="translate(802 58)">
+    <rect width="320" height="242" rx="22" fill="#0d1d2d" stroke="#214b70" stroke-width="1.5"/>
+    <rect x="24" y="24" width="272" height="38" rx="10" fill="#111f2e"/>
+    <circle cx="44" cy="43" r="5" fill="#58a6ff"/>
+    <rect x="60" y="37" width="96" height="11" rx="5.5" fill="#6e7681"/>
+    <rect x="232" y="37" width="40" height="11" rx="5.5" fill="#214b70"/>
+
+    <path d="M58 122H140M180 122H262M160 89V155" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M88 122L160 89M160 89L232 122M88 122L160 155M160 155L232 122" fill="none" stroke="#39d0d8" stroke-opacity=".40" stroke-width="1.5"/>
+
+    <circle cx="88" cy="122" r="19" fill="#102b45" stroke="#58a6ff"/>
+    <circle cx="160" cy="89" r="19" fill="#1f6feb"/>
+    <circle cx="232" cy="122" r="19" fill="#0b3140" stroke="#39d0d8"/>
+    <circle cx="160" cy="155" r="19" fill="#102b45" stroke="#58a6ff"/>
+
+    <text x="160" y="94" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" font-weight="800">AI</text>
+    <text x="88" y="126" text-anchor="middle" fill="#79c0ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="800">API</text>
+    <text x="232" y="126" text-anchor="middle" fill="#56d4dd" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="10" font-weight="800">RAG</text>
+    <text x="160" y="159" text-anchor="middle" fill="#79c0ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="10" font-weight="800">DATA</text>
+
+    <rect x="24" y="194" width="92" height="24" rx="12" fill="#102b45"/>
+    <text x="70" y="210" text-anchor="middle" fill="#79c0ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700">FastAPI</text>
+    <rect x="126" y="194" width="76" height="24" rx="12" fill="#0b3140"/>
+    <text x="164" y="210" text-anchor="middle" fill="#56d4dd" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700">Redis</text>
+    <rect x="212" y="194" width="84" height="24" rx="12" fill="#122a3d"/>
+    <text x="254" y="210" text-anchor="middle" fill="#79c0ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700">Agent</text>
+  </g>
+
+  <rect x="0" y="0" width="8" height="360" fill="url(#accent)"/>
+  </g>
+</svg>
