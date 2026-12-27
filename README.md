@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.mzrc.online">技术博客</a>
   ·
-  <a href="https://github.com/he2542?tab=repositories">全部项目</a>
+  <a href="https://github.com/he2542?tab=repositories&amp;type=source">全部项目</a>
 </p>
 
 ## About · 关于我
